@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HIMTI - Universitas Dian Nusantara</title>
+
+  <!-- AOS (on-scroll animations) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <img src="images/logo.jpg" alt="Logo HIMTI" class="logo" />
+      <div class="brand-text">
+        <div class="org">HIMTI</div>
+        <div class="org-sub">Universitas Dian Nusantara</div>
+      </div>
+    </div>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#visi">Visi &amp; Misi</a>
+      <a href="#struktur">Struktur</a>
+      <a href="#pembina">Pembina</a>
+      <a href="#divisi">Divisi</a>
+      <a href="#kegiatan">Kegiatan</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#event">Event</a>
+      <a href="#artikel">Artikel</a>
+      <a href="#kontak" class="cta">Gabung</a>
+    </nav>
+
+    <button class="hamburger" aria-label="Menu" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- mobile nav -->
+  <div id="mobileMenu" class="mobile-menu" style="display:none">
+    <a href="#beranda" onclick="hideMobile()">Beranda</a>
+    <a href="#tentang" onclick="hideMobile()">Tentang</a>
+    <a href="#visi" onclick="hideMobile()">Visi &amp; Misi</a>
+    <a href="#struktur" onclick="hideMobile()">Struktur</a>
+    <a href="#pembina" onclick="hideMobile()">Pembina</a>
+    <a href="#divisi" onclick="hideMobile()">Divisi</a>
+    <a href="#kegiatan" onclick="hideMobile()">Kegiatan</a>
+    <a href="#galeri" onclick="hideMobile()">Galeri</a>
+    <a href="#event" onclick="hideMobile()">Event</a>
+    <a href="#artikel" onclick="hideMobile()">Artikel</a>
+    <a href="#kontak" class="mobile-cta" onclick="hideMobile()">Gabung</a>
+  </div>
+
+  <!-- HERO / BERANDA -->
+  <main>
+    <section id="beranda" class="hero">
+      <div class="hero-left" data-aos="fade-right">
+        <span class="pill">HIMTI • Universitas Dian Nusantara</span>
+        <h1>Membangun Talenta Digital Kampus — Kolaborasi • Inovasi • Aksi</h1>
+        <p class="lead">Wadah mahasiswa Teknik Informatika untuk belajar, berkolaborasi, dan berkreasi lewat seminar, workshop, riset, dan kegiatan sosial.</p>
+
+        <div class="hero-cta">
+          <button class="btn primary" onclick="scrollToId('kontak')">Gabung Sekarang</button>
+          <a class="btn ghost" href="#kegiatan">Lihat Kegiatan</a>
+          <a class="social" href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+        </div>
+
+        <div class="hero-card" data-aos="fade-up" data-aos-delay="120">
+          <img src="https://source.unsplash.com/collection/8912952/120x120" alt="workshop" />
+          <div>
+            <div class="meta">Workshop Web Dev • 23 Mei 2025</div>
+            <div class="muted">Fasilitator: Tim Litbang</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right" data-aos="fade-left">
+        <div class="image-wrap">
+          <img src="https://source.unsplash.com/featured/?technology,students" alt="hero image" />
+          <div class="overlay-grid" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Tentang HIMTI</h2>
+        <p class="center muted" data-aos="fade-up" data-aos-delay="80">Himpunan Mahasiswa Teknik Informatika adalah organisasi yang menghimpun dan mewadahi
+aktivitas mahasiswadi lingkungan Program Studi Teknik informatika Fakultas teknik dan informatika 
+Universitas Dian Nusantara.</p>
+      </div>
+    </section>
+
+    <!-- Visi & Misi -->
+    <section id="visi" class="section light">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Visi &amp; Misi</h2>
+        <div class="cards-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="card">
+            <h3>Visi</h3>
+            <p>“Menjadikan Himpunan yang andal, profesional, inovatif, dan berintegritas dalam ilmu pengetahuan teknologi.Menginplementasikan teknologi kepada masyarakat yang banyak belum mengetahui perkembangan teknologi, dan menerapkan perkembangan teknologi yang bermanfaat dalam kehidupan sehari-hari dimasyarakat.”</p>
+          </div>
+          <div class="card">
+            <h3>Misi</h3>
+            <ul>
+              <li>Mengembangkan talenta inovatif yang membantu mendorong kemampuan ilmu pengetahuan teknologi.</li>
+              <li>Menumbuhkan rasa kepedulian mahasiswa informatika Universitas Dian Nusantara terhadap masyarakat.</li>
+              <li>Menyelenggarakan kegiatan yang bermanfaat sesuai aspirasi mahasiswa informatika Universitas Dian Nusantara.</li>
+              <li>Menjadikan organisasi agar lebih di kenal sebagai organisasi yang bermanfaat, baik untuk mahasiswa, universitas dan masyarakat.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Nilai</h3>
+            <ul>
+              <li>Kolaborasi</li>
+              <li>Integritas</li>
+              <li>Kreativitas</li>
+              <li>Profesionalisme</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Struktur -->
+    <section id="struktur" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Struktur Keanggotaan</h2>
+        <div class="cards-3" data-aos="zoom-in">
+          <div class="card"><h3>Ketua</h3><p class="muted">Koordinasi umum &amp; pengambilan keputusan.</p></div>
+          <div class="card"><h3>Wakil Ketua</h3><p class="muted">Mendampingi ketua, mengawasi program kerja.</p></div>
+          <div class="card"><h3>Sekretaris</h3><p class="muted">Administrasi &amp; dokumentasi kegiatan.</p></div>
+          <div class="card"><h3>Bendahara</h3><p class="muted">Pengelolaan keuangan organisasi.</p></div>
+          <div class="card"><h3>Pengurus Divisi</h3><p class="muted">Koordinator tiap divisi.</p></div>
+          <div class="card"><h3>Anggota</h3><p class="muted">Partisipan aktif kegiatan &amp; proyek.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pembina -->
+    <section id="pembina" class="section light">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Pembina</h2>
+        <div class="mentor-grid" data-aos="fade-up" data-aos-delay="80">
+          <div class="mentor-card">
+            <img src="https://source.unsplash.com/featured/?professor,portrait" alt="pembina1" />
+            <h4>Anita Ratnasari, S.Kom., M.Kom.</h4>
+            <p class="muted">Ketua Program Studi • Dosen Pembina</p>
+          </div>
+          <div class="mentor-card">
+            <img src="https://source.unsplash.com/featured/?lecturer,portrait" alt="pembina2" />
+            <h4>Bias Yulisa Geni, S.Kom., M.Kom.</h4>
+            <p class="muted">Sekretaris Program Studi • Dosen Pembina</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Divisi -->
+    <section id="divisi" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Divisi</h2>
+        <div class="cards-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="card"><h3>Litbang</h3><p class="muted">Riset &amp; pengembangan project.</p></div>
+          <div class="card"><h3>Diklat</h3><p class="muted">Pelatihan skill &amp; workshop.</p></div>
+          <div class="card"><h3>Humas</h3><p class="muted">Publikasi &amp; hubungan eksternal.</p></div>
+          <div class="card"><h3>Medkasi</h3><p class="muted">Logistik &amp; konsumsi acara.</p></div>
+          <div class="card"><h3>Organisasi</h3><p class="muted">SDM &amp; tata kelola internal.</p></div>
+          <div class="card"><h3>Danus</h3><p class="muted">Pendanaan &amp; sponsor.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kegiatan -->
+    <section id="kegiatan" class="section light">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Kegiatan Terbaru</h2>
+        <div class="events" data-aos="fade-up" data-aos-delay="80">
+          <article class="event-card">
+            <img src="https://source.unsplash.com/featured/?workshop,code" alt="">
+            <div>
+              <h4>Workshop Web Development</h4>
+              <p class="muted">Praktik fullstack &amp; deploy project.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img src="https://source.unsplash.com/featured/?hackathon,team" alt="">
+            <div>
+              <h4>Mini Hackathon</h4>
+              <p class="muted">Kompetisi ide &amp; implementasi 24 jam.</p>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img src="https://source.unsplash.com/featured/?seminar,conference" alt="">
+            <div>
+              <h4>Seminar Teknologi</h4>
+              <p class="muted">Sharing dari praktisi industry.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="section gallery-section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Galeri</h2>
+        <div class="gallery-grid" data-aos="fade-up" data-aos-delay="80">
+          <img src="https://source.unsplash.com/featured/?students,group" alt="">
+          <img src="https://source.unsplash.com/featured/?classroom,lecture" alt="">
+          <img src="https://source.unsplash.com/featured/?presentation,event" alt="">
+          <img src="https://source.unsplash.com/featured/?coding,desk" alt="">
+          <img src="https://source.unsplash.com/featured/?team,meeting" alt="">
+          <img src="https://source.unsplash.com/featured/?award,certificate" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- Event -->
+    <section id="event" class="section light">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Event Mendatang</h2>
+        <div class="cards-3" data-aos="fade-up">
+          <div class="card"><h3>Bootcamp Fullstack</h3><p class="muted">Intensif 2 minggu untuk membangun portfolio.</p></div>
+          <div class="card"><h3>Collab dengan Industri</h3><p class="muted">Project bersama perusahaan tech.</p></div>
+          <div class="card"><h3>Open Recruitment Divisi</h3><p class="muted">Rekrutmen anggota baru tiap semester.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artikel -->
+    <section id="artikel" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Artikel &amp; Tutorial</h2>
+        <div class="cards-3" data-aos="fade-up" data-aos-delay="80">
+          <div class="card"><h3>Tips Belajar Coding</h3><p class="muted">Metode belajar terstruktur untuk produktivitas.</p></div>
+          <div class="card"><h3>Intro Machine Learning</h3><p class="muted">Langkah pertama membangun model sederhana.</p></div>
+          <div class="card"><h3>Mendaftarkan Project ke GitHub</h3><p class="muted">Panduan praktis &amp; deployment.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners -->
+    <section id="partners" class="section light">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Partner &amp; Kolaborasi</h2>
+        <div class="partners" data-aos="zoom-in">
+          <img src="https://source.unsplash.com/collection/190727/200x60" alt="partner1">
+          <img src="https://source.unsplash.com/collection/190728/200x60" alt="partner2">
+          <img src="https://source.unsplash.com/collection/190729/200x60" alt="partner3">
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak & Form -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Kontak &amp; Form Gabung</h2>
+
+        <div class="contact-grid" data-aos="fade-up" data-aos-delay="80">
+          <div class="contact-info">
+            <h3>Hubungi Kami</h3>
+            <p class="muted">Sekretariat HIMTI • Gedung Teknik Informatika, Universitas Dian Nusantara</p>
+
+            <ul class="contact-list">
+              <li><strong>Email:</strong> hima.informatika@undira.ac.id</li>
+              <li><strong>Instagram:</strong> <a href="https://www.instagram.com/himti_undira?igsh=MWtxNmxzbm02YXhlZg==" target="_blank" rel="noopener">@himti_undira</a></li>
+              <li><strong>Github:</strong> <a href="https://github.com/himti-undira" target="_blank" rel="noopener">himti-undira</a></li>
+            </ul>
+          </div>
+
+          <div class="form-wrap">
+            <form id="joinForm" onsubmit="handleForm(event)">
+              <input type="text" id="name" placeholder="Nama Lengkap" required>
+              <input type="text" id="nim" placeholder="NIM" required>
+              <input type="email" id="email" placeholder="Email" required>
+              <input type="text" id="prodi" placeholder="Program Studi / Semester" required>
+              <textarea id="reason" rows="4" placeholder="Alasan bergabung (singkat)"></textarea>
+              <button type="submit" class="btn primary">Kirim Pendaftaran</button>
+              <div id="formMsg" class="form-msg" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong>HIMTI - Universitas Dian Nusantara</strong>
+        <div class="muted">© <span id="year"></span> HIMTI UD. All rights reserved.</div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Sitemap</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+:root{
+  --biru: #0b2e59;
+  --hijau: #2ca24c;
+  --putih: #ffffff;
+  --abu: #f6f7fa;
+  --muted: #6b7280;
+  --radius: 12px;
+  --shadow: 0 8px 30px rgba(11,46,89,0.06);
+  --glass: rgba(255,255,255,0.7);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,var(--abu), #ffffff);
+  color: #0f1724;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+
+/* Header */
+.nav{
+  position:fixed;left:0;right:0;top:0;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;padding:12px 28px;
+  background: rgba(255,255,255,0.88);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(11,46,89,0.04);
+  z-index:200;
+}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{height:52px;width:52px;border-radius:10px;object-fit:cover;box-shadow:0 6px 18px rgba(11,46,89,0.06)}
+.brand-text .org{font-weight:700;color:var(--biru)}
+.brand-text .org-sub{font-size:12px;color:var(--muted)}
+
+/* nav links */
+.nav-links{display:flex;gap:10px;align-items:center}
+.nav-links a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600;font-size:14px}
+.nav-links a:hover{color:var(--biru);background: rgba(11,46,89,0.03)}
+.nav-links .cta{background:var(--hijau);color:white;padding:8px 12px;border-radius:10px}
+
+/* hamburger */
+.hamburger{display:none;background:transparent;border:none;cursor:pointer;padding:8px;border-radius:8px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--biru);margin:4px 0;border-radius:2px}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 480px;gap:40px;padding:96px 6% 48px;align-items:center;position:relative;overflow:hidden}
+.pill{display:inline-block;background:linear-gradient(90deg,var(--hijau),#2fb86b);color:white;padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
+.hero h1{font-size:32px;color:var(--biru);margin:18px 0 12px;line-height:1.05}
+.lead{color:var(--muted);max-width:62ch}
+.hero-cta{display:flex;gap:12px;align-items:center;margin-top:12px}
+.btn{font-weight:700;padding:10px 14px;border-radius:10px;border:none;cursor:pointer}
+.primary{background:var(--biru);color:white;box-shadow:var(--shadow)}
+.ghost{background:transparent;border:1px solid rgba(11,46,89,0.06);color:var(--biru);padding:8px 12px;border-radius:10px}
+.social{color:var(--biru);font-weight:700;padding:8px 10px;text-decoration:none}
+
+/* hero right image */
+.image-wrap{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(11,46,89,0.04);position:relative}
+.image-wrap img{width:100%;height:420px;object-fit:cover;display:block}
+.overlay-grid{position:absolute;inset:0;background-image:
+  linear-gradient(transparent 92%, rgba(11,46,89,0.03) 92%),
+  linear-gradient(90deg, transparent 92%, rgba(11,46,89,0.03) 92%);
+background-size:120px 120px;opacity:0.06;pointer-events:none;}
+
+/* hero card */
+.hero-card{display:flex;gap:12px;align-items:center;margin-top:18px;background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.75));padding:12px;border-radius:12px;box-shadow:var(--shadow);border:1px solid rgba(11,46,89,0.04)}
+.hero-card img{width:72px;height:72px;border-radius:8px;object-fit:cover}
+.meta{font-weight:700;color:var(--biru)}.muted{color:var(--muted);font-size:14px}
+
+/* sections */
+.section{padding:64px 6%}
+.light{background:var(--abu)}
+.container{max-width:1150px;margin:0 auto}
+
+/* titles & grids */
+.section-title{text-align:center;color:var(--biru);font-size:20px;margin-bottom:18px;font-weight:700}
+.center{text-align:center}
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;padding:18px;border-radius:12px;box-shadow:var(--shadow);border:1px solid rgba(11,46,89,0.04)}
+.card h3{color:var(--biru);margin-bottom:8px}
+.card ul{padding-left:18px;color:var(--muted)}
+
+/* mentor / pembina */
+.mentor-grid{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+.mentor-card{background:white;padding:12px;border-radius:12px;text-align:center;max-width:260px;box-shadow:var(--shadow)}
+.mentor-card img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:8px}
+
+/* events */
+.events{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+.event-card{display:flex;gap:12px;background:white;border-radius:12px;padding:10px;align-items:center;box-shadow:var(--shadow);max-width:360px}
+.event-card img{width:120px;height:80px;object-fit:cover;border-radius:8px}
+
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gallery-grid img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+
+/* partners */
+.partners{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap}
+.partners img{height:48px;opacity:0.9;filter:grayscale(0.1)}
+
+/* contact & form */
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:start}
+.contact-info h3{color:var(--biru)}
+.form-wrap form{display:flex;flex-direction:column}
+.form-wrap input,.form-wrap textarea{padding:12px;border-radius:10px;border:1px solid rgba(11,46,89,0.06);margin-bottom:10px}
+.form-msg{margin-top:8px;color:var(--muted)}
+
+/* footer */
+footer{background:linear-gradient(90deg,var(--biru), #09284b);color:white;padding:28px 6%}
+.footer-grid{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.footer-links a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:12px}
+
+/* responsive */
+@media (max-width:1100px){
+  .hero{grid-template-columns:1fr; padding-top:120px}
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .nav-links{display:none}
+  .hamburger{display:block}
+  .image-wrap img{height:360px}
+}
+@media (max-width:640px){
+  .cards-3{grid-template-columns:1fr}
+  .hero h1{font-size:22px}
+  .gallery-grid img{height:120px}
+  .image-wrap img{height:240px}
+  .brand-text .org-sub{display:none}
+}
